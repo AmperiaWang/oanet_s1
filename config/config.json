@@ -1,0 +1,37 @@
+{
+    "size": {
+        "h": 800,
+        "w": 1280
+    },
+    "view": {
+        "fr": 24,
+        "watermark": true
+    },
+    "denoise": {
+        "k": 3,
+        "th": 2
+    },
+    "emc": {
+        "scale": 4,
+        "a": 0.01,
+        "b": 0.3
+    },
+    "denoise_2": {
+        "k": 3,
+        "th": 4
+    },
+    "mta": {
+        "scale": 10,
+        "snn_model": "model/snn.pt",
+        "ann_model": "model/ann.pt",
+        "ts": 1,
+        "tpp": false,
+        "inf_seq": true
+    },
+    "ff": {
+        "k_d": 0.6,
+        "k_i": 0.4,
+        "th": 1.0,
+        "t_ref": 5.0
+    }
+}

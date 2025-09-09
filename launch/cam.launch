@@ -1,0 +1,3 @@
+<launch>
+    <node pkg="oanet_s1" type="cam_celex5_sub" name="cam_celex5_sub" output="screen" respawn="true"></node>
+</launch>

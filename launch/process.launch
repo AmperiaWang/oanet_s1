@@ -1,0 +1,5 @@
+<launch>
+    <node pkg="oanet_s1" type="process_emc.py" name="process_emc" output="screen" respawn="true"></node>
+    <node pkg="oanet_s1" type="process_snn.py" name="process_snn" output="screen" respawn="true"></node>
+    <node pkg="oanet_s1" type="process_view.py" name="process_view" output="screen" respawn="true"></node>
+</launch>
